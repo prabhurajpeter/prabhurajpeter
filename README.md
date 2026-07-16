@@ -46,13 +46,11 @@ Welcome to my GitHub! 👋
 
 ## 📊 GitHub Stats
 
-Replace the username below if needed:
+![Stats](https://github-readme-stats.vercel.app/api?username=prabhurajpeter&show_icons=true&theme=tokyonight)
 
-![Stats](https://github-readme-stats.vercel.app/api?username=prabhurajpeterj&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=prabhurajpeter&layout=compact&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=prabhurajpeterj&layout=compact&theme=tokyonight)
-
-![Streak](https://streak-stats.demolab.com?user=prabhurajpeterj&theme=tokyonight)
+![Streak](https://streak-stats.demolab.com?user=prabhurajpeter&theme=tokyonight)
 
 ## 🌱 Currently Learning
 
